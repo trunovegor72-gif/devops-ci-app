@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/trunovegor72-gif/devops-ci-app"
+app_tag: "4b6fcf68ae84bba10b58a3ddac431d986f1e981c"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
